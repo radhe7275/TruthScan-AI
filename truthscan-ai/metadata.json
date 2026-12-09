@@ -1,0 +1,6 @@
+{
+  "name": "TruthScan AI",
+  "description": "Universal multimodal AI content detection and digital media forensics platform for images, videos, and audio. Detect the Fake. Reveal the Truth.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
